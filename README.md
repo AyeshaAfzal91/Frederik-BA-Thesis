@@ -27,7 +27,8 @@
 | Matrix room for chat (create an account at matrix.org) | DONE |
 | Access to HPC systems (Fritz/Helma) at NHR@FAU (Portal: https://portal.hpc.fau.de; login: `ssh -Y ihpcXXXh@fritz.nhr.fau.de`) | DONE+TODO |
 
-Fill https://hpc.fau.de/tier3-access-to-fritz
+Fill  https://hpc.fau.de/access-to-helma-cpu (Helma doc: https://doc.nhr.fau.de/clusters/helma)
+Fill https://hpc.fau.de/tier3-access-to-fritz (Fritz doc: https://doc.nhr.fau.de/clusters/fritz)
 FAU e-mail
 Multi-node
 Compute time: 1000

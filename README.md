@@ -14,7 +14,7 @@
 | FAU | frederik.janssen@fau.de |
 | Gmail | frederik04.fj@gmail.com |
 | GitHub | @DevFeddy |
-| Matrix | frederik04.fj@gmail.com |
+| Matrix | @ax23yhaz:fau.de |
 
 ### Status Overview
 

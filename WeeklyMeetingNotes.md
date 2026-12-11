@@ -6,4 +6,5 @@
 
 ### TODO 
 - Access to Helma
-- 
+- Understand the test case from both user-side and developer-side
+- Start with the own first task
